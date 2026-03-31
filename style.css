@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+}
+
+.tarolo, .kedvenc {
+    padding: 10px;
+}
+
+h2 {
+    background: #ddd;
+    color: black;
+    text-align: center;
+    padding: 8px;
+    font-style: italic;
+}
+
+.tarolo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.kartya {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+    background: #111;
+}
+
+.kartya img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.kartya button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.nagykepKartya {
+    text-align: center;
+    border: 1px solid gray;
+    padding: 20px;
+    background: #111;
+}
+
+.nagykepKartya img {
+    max-width: 100%;
+    max-height: 400px;
+}
